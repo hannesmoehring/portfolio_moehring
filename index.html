@@ -22,14 +22,91 @@
     </div>
 </nav>
 
-    <!-- Hero Section -->
-    <section id="home" class="section h-screen flex items-center justify-center bg-primary parallax" style="background-image: url('hero-background.jpg');">
-      <div class="text-center fade-in">
-          <div class="w-64 h-64 mx-auto mb-8 rounded-full bg-white overflow-hidden">
-              <img src="portrait.png" alt="Your Photo" class="w-full h-full object-cover">
+    <!-- Hero Section with 3D CSS Laptop -->
+    <section id="home" class="section h-screen relative overflow-hidden bg-gradient-to-br from-gray-900 via-blue-900 to-gray-900">
+      <!-- Animated background -->
+      <div class="animated-bg"></div>
+      
+      <!-- 3D Laptop -->
+      <div class="laptop-container">
+        <div class="laptop">
+          <!-- Laptop Base -->
+          <div class="laptop-base">
+            <div class="keyboard">
+              <!-- Keyboard keys -->
+              <div class="key-row">
+                <div class="key"></div>
+                <div class="key"></div>
+                <div class="key"></div>
+                <div class="key"></div>
+                <div class="key"></div>
+                <div class="key"></div>
+                <div class="key"></div>
+                <div class="key"></div>
+                <div class="key"></div>
+                <div class="key"></div>
+              </div>
+              <div class="key-row">
+                <div class="key"></div>
+                <div class="key"></div>
+                <div class="key"></div>
+                <div class="key"></div>
+                <div class="key"></div>
+                <div class="key"></div>
+                <div class="key"></div>
+                <div class="key"></div>
+                <div class="key"></div>
+                <div class="key"></div>
+              </div>
+              <div class="key-row">
+                <div class="key"></div>
+                <div class="key"></div>
+                <div class="key"></div>
+                <div class="key"></div>
+                <div class="key"></div>
+                <div class="key"></div>
+                <div class="key"></div>
+                <div class="key"></div>
+                <div class="key"></div>
+              </div>
+              <div class="key-row">
+                <div class="key"></div>
+                <div class="key"></div>
+                <div class="key"></div>
+                <div class="key"></div>
+                <div class="key"></div>
+                <div class="key"></div>
+                <div class="key"></div>
+                <div class="key"></div>
+              </div>
+              <div class="key-row">
+                <div class="key" style="width: 200px;"></div>
+              </div>
+            </div>
+            <div class="trackpad"></div>
           </div>
-          <h1 class="text-4xl font-bold text-white mb-4">Hannes Möhring</h1>
-          <h4 class="text-lg text-white">glad you made it.</h4>
+          
+          <!-- Laptop Screen -->
+          <div class="laptop-screen">
+            <div class="screen-content">
+              <div class="code-line">const developer = {</div>
+              <div class="code-line">&nbsp;&nbsp;name: "Hannes Möhring",</div>
+              <div class="code-line">&nbsp;&nbsp;location: "Munich, Germany",</div>
+              <div class="code-line">&nbsp;&nbsp;passion: "Problem Solving"</div>
+              <div class="code-line">};</div>
+            </div>
+          </div>
+        </div>
+      </div>
+      
+      <!-- Text Content -->
+      <div class="hero-text-container fade-in">
+        <h1>Hannes Möhring</h1>
+        <h4>Computer Science Student & Developer</h4>
+        <p>
+          Hey, I'm Hannes! I'm 21, originally from Bremen and right now I'm studying Computer Science at TUM in Munich.
+          <br>Welcome to my portfolio - glad you made it.
+        </p>
       </div>
   </section>
 
